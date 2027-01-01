@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Nightscape
+Comment=Stack and edit landscape astrophotography
+Exec=nightscape %F
+Icon=org.nightscape.Nightscape
+Terminal=false
+Categories=Graphics;Photography;Qt;
+StartupNotify=true
+MimeType=application/x-nightscape-project;image/tiff;image/fits;

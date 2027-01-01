@@ -1,0 +1,16 @@
+{
+  "machine": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "cpu_logical": 12,
+  "width": 6000,
+  "height": 4000,
+  "frames": 64,
+  "configured_memory_mib": 4096,
+  "input": "same ramp TIFF referenced repeatedly",
+  "mode": "fixed terrain, mean",
+  "status": "completed",
+  "scratch_bytes": 312000000,
+  "effective_samples_center": 64.0,
+  "max_center_error": 6.61015510559082e-05,
+  "seconds": 101.154,
+  "peak_rss_kib": 2833608
+}

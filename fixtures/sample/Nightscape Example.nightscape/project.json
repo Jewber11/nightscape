@@ -1,0 +1,180 @@
+{
+  "schema": 2,
+  "frames": [
+    {
+      "id": "956ae3a3cbf944ffbed1b91ad6206985",
+      "path": "assets/956ae3a3cbf944ffbed1b91ad6206985.tif",
+      "identity": {
+        "size": 864864,
+        "mtime_ns": 1796616231112280486,
+        "sha256": "38ffaa6fdac195adc097591d4f62267b9ab0bda9e6c72d4d9d745c56586828c1"
+      },
+      "role": "Sky and foreground",
+      "included": true,
+      "metadata": {
+        "source_name": "Night sky 01.tif",
+        "exposure": 15.0,
+        "iso": 1600.0,
+        "aperture": 2.8,
+        "focal_length": 24.0,
+        "capture_time": "2024-08-12T02:00:00-04:00"
+      },
+      "group": "",
+      "focus": "",
+      "tracked": false,
+      "weight": 1.0,
+      "meteor": false,
+      "transfer": "auto"
+    },
+    {
+      "id": "e0e172ce40f04ac2818b5330d89b1089",
+      "path": "assets/e0e172ce40f04ac2818b5330d89b1089.tif",
+      "identity": {
+        "size": 864856,
+        "mtime_ns": 1796616231190280897,
+        "sha256": "751caf83050c377508e92159272b81df59f753b876bafecd9d8bdedf63108a04"
+      },
+      "role": "Sky and foreground",
+      "included": true,
+      "metadata": {
+        "source_name": "Night sky 02.tif",
+        "exposure": 15.0,
+        "iso": 1600.0,
+        "aperture": 2.8,
+        "focal_length": 24.0,
+        "capture_time": "2024-08-12T02:01:00-04:00"
+      },
+      "group": "",
+      "focus": "",
+      "tracked": false,
+      "weight": 1.0,
+      "meteor": false,
+      "transfer": "auto"
+    },
+    {
+      "id": "4c20f17f108b4c0abaaf7bfe3221d1fa",
+      "path": "assets/4c20f17f108b4c0abaaf7bfe3221d1fa.tif",
+      "identity": {
+        "size": 864852,
+        "mtime_ns": 1796616231272281329,
+        "sha256": "86357cd5575455cfe50d21d4fdb96da098ebbaca0582b5dffe3bda508e41851b"
+      },
+      "role": "Sky and foreground",
+      "included": true,
+      "metadata": {
+        "source_name": "Night sky 03.tif",
+        "exposure": 15.0,
+        "iso": 1600.0,
+        "aperture": 2.8,
+        "focal_length": 24.0,
+        "capture_time": "2024-08-12T02:02:00-04:00"
+      },
+      "group": "",
+      "focus": "",
+      "tracked": false,
+      "weight": 1.0,
+      "meteor": false,
+      "transfer": "auto"
+    },
+    {
+      "id": "7571dae3ad4545379f70302aa408824b",
+      "path": "assets/7571dae3ad4545379f70302aa408824b.tif",
+      "identity": {
+        "size": 864700,
+        "mtime_ns": 1796616231351281745,
+        "sha256": "8ac79112ffbe3fe8b2357be3d38ea7087042dabadbf747415c89d4b10a170ef2"
+      },
+      "role": "Sky and foreground",
+      "included": true,
+      "metadata": {
+        "source_name": "Night sky 04.tif",
+        "exposure": 15.0,
+        "iso": 1600.0,
+        "aperture": 2.8,
+        "focal_length": 24.0,
+        "capture_time": "2024-08-12T02:03:00-04:00"
+      },
+      "group": "",
+      "focus": "",
+      "tracked": false,
+      "weight": 1.0,
+      "meteor": false,
+      "transfer": "auto"
+    },
+    {
+      "id": "aad8ab02903b48758a40715720218074",
+      "path": "assets/aad8ab02903b48758a40715720218074.tif",
+      "identity": {
+        "size": 864642,
+        "mtime_ns": 1796616231428282150,
+        "sha256": "5d3edf7294168d1cbd623ac35f3862efbe60391f722dfecdd0ae457eff4f4252"
+      },
+      "role": "Sky and foreground",
+      "included": true,
+      "metadata": {
+        "source_name": "Night sky 05.tif",
+        "exposure": 15.0,
+        "iso": 1600.0,
+        "aperture": 2.8,
+        "focal_length": 24.0,
+        "capture_time": "2024-08-12T02:04:00-04:00"
+      },
+      "group": "",
+      "focus": "",
+      "tracked": false,
+      "weight": 1.0,
+      "meteor": false,
+      "transfer": "auto"
+    }
+  ],
+  "recipe": {
+    "mode": "Freeze foreground",
+    "method": "Robust mean",
+    "sky_reference": "956ae3a3cbf944ffbed1b91ad6206985",
+    "ground_reference": "956ae3a3cbf944ffbed1b91ad6206985",
+    "sky_alignment": "Stars",
+    "ground_alignment": "Tripod",
+    "foreground": "Average",
+    "automatic_mask": true,
+    "invert_mask": false,
+    "feather": 2.0,
+    "edge_shift": 0.0,
+    "normalize_sky": false,
+    "lens_k1": 0.0,
+    "lens_k2": 0.0,
+    "lens_projection": "Rectilinear",
+    "focal_pixels": 0.0,
+    "sky_minutes": 0.0,
+    "memory_mib": 768,
+    "locked": [],
+    "pinned": {},
+    "adjustments": {
+      "Global": {
+        "exposure": 0.28
+      },
+      "Sky": {
+        "curve": 0.16
+      },
+      "Foreground": {
+        "exposure": 0.19
+      }
+    },
+    "curves": {},
+    "gradient_samples": [],
+    "gradient_anchor": "",
+    "color_gains": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "photometry_report": {},
+    "sky_solution": {},
+    "external_sky": {},
+    "crop": [],
+    "rotation": 0.0,
+    "resize_width": 0,
+    "capture_notes": ""
+  },
+  "strokes": [],
+  "snapshots": {}
+}

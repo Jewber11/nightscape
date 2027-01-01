@@ -1,0 +1,13 @@
+Package: nightscape
+Version: 0.1.0
+Section: graphics
+Priority: optional
+Architecture: all
+Maintainer: Nightscape Project <nightscape@localhost>
+Depends: python3 (>= 3.11), python3-pyqt6, python3-numpy, python3-pil, libtiff6, liblcms2-2, libraw23t64 | libraw23, libcfitsio10t64 | libcfitsio10
+Recommends: libgexiv2-2
+Suggests: hugin, hugin-tools, astrometry.net
+Description: Native Linux landscape astrophotography workstation
+ Nightscape registers and integrates celestial and terrestrial image branches
+ independently, combines them using an editable skyline mask, and exports
+ color-managed photographic images. Includes a Qt desktop and headless CLI.

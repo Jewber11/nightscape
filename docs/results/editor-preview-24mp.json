@@ -1,0 +1,12 @@
+{
+  "system": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "native_width": 6000,
+  "native_height": 4000,
+  "proxy_width": 1000,
+  "proxy_height": 667,
+  "runs": 12,
+  "cold_ms": 594.1275189979933,
+  "median_cached_ms": 138.54335249925498,
+  "max_cached_ms": 149.47519799898146,
+  "operations": "global exposure, contrast and saturation plus RGBA viewport conversion"
+}

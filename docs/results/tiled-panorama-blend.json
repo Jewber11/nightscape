@@ -1,0 +1,41 @@
+{
+  "system": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "width": 7600,
+  "height": 3800,
+  "panels": 3,
+  "seconds": 20.31132116200024,
+  "peak_rss_kib": 1940124,
+  "disk_buffer_bytes": 1530641024,
+  "uncovered": 0,
+  "peak_overlap": 2,
+  "max_error_red": 1.4901161193847656e-06,
+  "note": "native renderer inputs are pre-aligned; Hugin and star/terrain geometry are outside this measurement",
+  "overlap": [
+    {
+      "panels": [
+        0,
+        1
+      ],
+      "samples": 23965,
+      "scatter": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "model": "gain"
+    },
+    {
+      "panels": [
+        1,
+        2
+      ],
+      "samples": 24992,
+      "scatter": [
+        0.0,
+        8.940696716308594e-08,
+        8.940696716308594e-08
+      ],
+      "model": "gain"
+    }
+  ]
+}

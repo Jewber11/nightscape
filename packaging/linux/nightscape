@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+prefix=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
+export PYTHONPATH="$prefix/lib/nightscape${PYTHONPATH:+:$PYTHONPATH}"
+exec /usr/bin/python3 -m nightscape.desktop "$@"
